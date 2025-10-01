@@ -17,8 +17,7 @@ This project demonstrates how to deploy an **EC2 instance** using Terraform and 
 ## Setup Instructions
 1. Clone the repo:
 ```bash
-git clone <your-repo-url>
-cd project2
+git clone https://github.com/vyshnavipidaparthi/Launch-a-virtual-machine-on-ec2
 
 2. Initialize Terraform:
 terraform init
