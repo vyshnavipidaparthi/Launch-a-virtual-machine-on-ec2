@@ -1,0 +1,13 @@
+# Terraform folders and state files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# SSH private keys
+*.pem
+id_rsa
+
+# Logs (optional)
+*.log
